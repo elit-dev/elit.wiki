@@ -1,1 +1,1 @@
-Welcome to the Jmarcel wiki!
+Welcome to the Elit Framework wiki!
